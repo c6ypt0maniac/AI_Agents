@@ -1,0 +1,10 @@
+
+dotenv
+langchain_groq
+langchain_community
+langchain_core
+langchain
+langgraph
+langchain_core
+markdownify
+streamlit
