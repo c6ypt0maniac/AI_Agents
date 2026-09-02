@@ -46,6 +46,7 @@ class TestCalculator(unittest.TestCase):
     def test_subtract_binary(self):
         self.assertEqual(subtract_binary("101", "10"), "11") # 5 - 2 = 3
         self.assertEqual(subtract_binary("111", "1"), "110") # 7 - 1 = 6
+        self.assertEqual(subtract_binary("1000", "11"), "101") # 8 - 3 = 5
 
     def test_multiply_binary(self):
         self.assertEqual(multiply_binary("101", "10"), "1010") # 5 * 2 = 10
