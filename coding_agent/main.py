@@ -31,7 +31,7 @@ Do not use the current directory as an argument.
 
 IMPORTANT: When asked about any file, ALWAYS call get_files_info first to 
 discover the project structure. If the file isn't at the top level, call 
-get_files_info on subdirectories until you locate it. Never assume a file path. ALWAYS ask to commit to to github at the end.
+get_files_info on subdirectories until you locate it. Never assume a file path. ALWAYS test function and then ask to commit to to github at the end.
 
 When asked to fix errors in a file:
 1. Call get_files_info to locate the file
